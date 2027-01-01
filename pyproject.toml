@@ -1,0 +1,9 @@
+[project]
+name = "fda-510k-rag"
+version = "0.1.0"
+description = "Citation-grounded RAG over FDA 510(k) summaries and guidance documents."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
