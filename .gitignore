@@ -222,7 +222,23 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Project data (raw downloads are never committed)
+# Environment & secrets (.env is covered above)
+.env.*
+!.env.example
+
+# Raw & processed FDA data (keep data/eval/ tracked!)
+# Use dir/* rather than dir/ so the .gitkeep negations still apply.
 data/raw/*
 !data/raw/.gitkeep
-.env
+data/processed/*
+!data/processed/.gitkeep
+*.pdf
+
+# Local database / vector store volumes
+pgdata/
+postgres_data/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
