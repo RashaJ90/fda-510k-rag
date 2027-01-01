@@ -226,12 +226,8 @@ __marimo__/
 .env.*
 !.env.example
 
-# Raw & processed FDA data (keep data/eval/ tracked!)
-# Use dir/* rather than dir/ so the .gitkeep negations still apply.
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
+# FDA data and eval sets stay local
+data/
 *.pdf
 
 # Local database / vector store volumes
